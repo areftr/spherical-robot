@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Engine / local artifacts under data — keep version/ref checkpoints trackable
+logs/
+data/*
+!data/version-checkpoint/
+!data/version-checkpoint/**
+!data/ref-checkpoint/
+!data/ref-checkpoint/**
+data/version-checkpoint_temp/
+data/version-checkpoint_temp/**
+.env
