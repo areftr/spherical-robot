@@ -1,0 +1,2 @@
+addpath('analyses/')
+addpath('data/')

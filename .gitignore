@@ -1,3 +1,6 @@
+# Notebooks
+*.ipynb
+
 # Python
 __pycache__/
 *.py[cod]
@@ -9,13 +12,16 @@ venv/
 dist/
 build/
 
-# Engine / local artifacts under data — keep version/ref checkpoints trackable
+# Engine / local artifacts under data
 logs/
 data/*
-!data/version-checkpoint/
-!data/version-checkpoint/**
-!data/ref-checkpoint/
-!data/ref-checkpoint/**
-data/version-checkpoint_temp/
-data/version-checkpoint_temp/**
 .env
+
+# IDE
+.vscode/
+.cursor/
+pyrightconfig.json
+
+# Engine directory (track directory only)
+engine/*
+!engine/.gitkeep

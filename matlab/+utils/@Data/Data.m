@@ -1,0 +1,2 @@
+classdef Data < handle
+end

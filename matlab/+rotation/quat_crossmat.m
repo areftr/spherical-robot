@@ -1,0 +1,9 @@
+function mat = quat_crossmat(vec)
+        a = vec(1);
+        b = vec(2);
+        c = vec(3);
+        mat = [ 0  c -b  a;...
+                   -c  0  a  b;...
+                    b -a  0  c;...
+                   -a -b -c  0];  
+end
